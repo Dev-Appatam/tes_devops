@@ -1,3 +1,8 @@
 Bonjour 
 Comment tu vas?
 Moi je vais bien merci
+
+Ceci est la nouvelle modification de ma nouvelle branche pour le test
+
+
+Ceci est la modification de la branch suite-doc-2
